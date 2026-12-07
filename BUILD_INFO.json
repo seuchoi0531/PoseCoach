@@ -1,0 +1,32 @@
+{
+  "source_checkpoint": "grad_proj(2).zip / checkpoints/best_model.pt",
+  "checkpoint_sha256": "0368eebeb9f357433b4a5206573263fcfcc82d4d98a585347136639568056d75",
+  "checkpoint_modified": false,
+  "default_reference": null,
+  "default_threshold_source": "mixed_training_reference_and_configured_rules",
+  "tests_passed": 74,
+  "actual_user_camera_tested": false,
+  "windows_audio_tested": false,
+  "version": "press-angle-support-2026-11-10",
+  "mode": "always_on_model_routed_feedback",
+  "feedback_exercises": {
+    "squat": "side",
+    "plank": "side",
+    "overhead_press": "front: correction; other views: visible-arm motion only"
+  },
+  "idle_sources": [
+    "standing",
+    "walking",
+    "sitting"
+  ],
+  "view_source": "experimental_landmark_geometry",
+  "training_npz_available": true,
+  "label_order_verified": true,
+  "manual_press_mode": true,
+  "action_history": true,
+  "press_video_inputs_tested": [
+    "63474_2.mp4",
+    "64373_2.mp4"
+  ],
+  "squat_reference_ui": false
+}

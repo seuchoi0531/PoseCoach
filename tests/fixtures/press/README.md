@@ -1,0 +1,3 @@
+These raw MediaPipe landmarks were extracted from user-supplied 63474_2.mp4 and 64373_2.mp4 with mapping_engine.capture_landmarks.extract_video (Pose complexity 1, detection/tracking confidence 0.55). Arrays: landmarks (frames,33,4), timestamps seconds, fps, width, height. They are development regression inputs, not independent accuracy or correct-posture ground truth. The first clip has an observable repetition; the second loses the tracked wrist out of frame at its peak. Original videos are not bundled.
+
+The extracted NPZ files are optional local fixtures and are excluded from the public repository. The corresponding tests skip when those files are unavailable.

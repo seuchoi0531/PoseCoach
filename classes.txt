@@ -1,0 +1,6 @@
+overhead_press
+plank
+sitting
+squat
+standing
+walking

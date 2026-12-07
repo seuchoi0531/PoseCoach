@@ -1,0 +1,12 @@
+{
+  "labels": [
+    "overhead_press",
+    "plank",
+    "sitting",
+    "squat",
+    "standing",
+    "walking"
+  ],
+  "verified": true,
+  "provenance": "User-supplied training pose.npz label_names matches classes.txt; previous 180-window training-data checkpoint sanity check agreed. Not independent test accuracy."
+}

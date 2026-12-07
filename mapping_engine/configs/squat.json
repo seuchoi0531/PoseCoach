@@ -1,0 +1,66 @@
+{
+  "id": "squat",
+  "title": "스쿼트 / 측면",
+  "camera": "side",
+  "threshold_source": "MIXED_TRAINING_REFERENCE_AND_CONFIGURED_RULES",
+  "phase": {
+    "feature": "knee_angle",
+    "start_value": 176,
+    "peak_value": 82,
+    "ema_alpha": 0.54,
+    "start_threshold": 0.11,
+    "start_confirm": 2,
+    "min_turn_progress": 0.26,
+    "turn_delta": 0.075,
+    "return_threshold": 0.14,
+    "return_confirm": 3,
+    "labels": {
+      "idle": "대기",
+      "peak": "최저점",
+      "outgoing": "하강",
+      "incoming": "상승",
+      "complete": "반복 완료"
+    }
+  },
+  "rules": [
+    {
+      "code": "SQUAT_SHALLOW",
+      "feature": "knee_angle",
+      "operator": "max",
+      "value": 119,
+      "when": "peak",
+      "persistence": 1,
+      "joint": "knee",
+      "unit": "deg",
+      "message": "최저점에서 무릎 굽힘이 설정 기준보다 작습니다. 내려간 깊이를 확인해 주세요.",
+      "threshold_source": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA"
+    },
+    {
+      "code": "SQUAT_TRUNK_LEAN",
+      "feature": "trunk_lean",
+      "operator": "max",
+      "value": 51.758,
+      "when": "moving",
+      "persistence": 4,
+      "joint": "hip",
+      "unit": "deg",
+      "message": "몸통 기울기가 설정 기준을 넘었습니다. 상체 기울기를 확인해 주세요.",
+      "threshold_source": "TRAINING_REFERENCE_ASSUMED_CORRECT"
+    }
+  ],
+  "reference": "squat_calibrated.json",
+  "dtw_features": [
+    {
+      "name": "knee_angle",
+      "scale": 30
+    },
+    {
+      "name": "trunk_lean",
+      "scale": 25
+    },
+    {
+      "name": "hip_ankle_height",
+      "scale": 1.0
+    }
+  ]
+}
