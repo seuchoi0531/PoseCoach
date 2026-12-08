@@ -1,0 +1,31 @@
+/.venv/
+/.form-exe-build/
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local build artifacts and manuscript drafts
+/FORM_Windows_x64*.zip
+/*.docx
+
+# Local recordings, training inputs, and derived landmarks
+/recordings/
+/dataset_reports/
+/annotations_auto.csv
+/pose.npz
+/cache.zip
+/mapping_engine/backups/
+/mapping_engine/calibrated/
+/mapping_engine/references/
+/tests/fixtures/press/*.npz
+
+# Local settings and credentials
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example

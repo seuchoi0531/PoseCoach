@@ -1,0 +1,81 @@
+{
+  "source_checkpoint": "grad_proj(2).zip / checkpoints/best_model.pt",
+  "checkpoint_sha256": "0368eebeb9f357433b4a5206573263fcfcc82d4d98a585347136639568056d75",
+  "checkpoint_modified": false,
+  "default_reference": null,
+  "default_threshold_source": "mixed_training_reference_and_configured_rules",
+  "tests_passed": 115,
+  "actual_user_camera_tested": false,
+  "windows_audio_tested": false,
+  "version": "short-coaching-cues-2026-12-08",
+  "mode": "model_led_session_lock_and_adaptive_repetition_feedback",
+  "feedback_exercises": {
+    "squat": "side, bounded ambiguous-view continuity during existing session",
+    "plank": "side forearm plank: horizontal alignment, hip/knee extension, arm verticality, elbow flexion, head alignment; partial scope for occlusion",
+    "overhead_press": "full correction at observed validated frontal frames; visible arm extension at side/frontal candidate; rear/unknown motion only"
+  },
+  "idle_sources": [
+    "standing",
+    "walking",
+    "sitting"
+  ],
+  "view_source": "experimental_landmark_geometry",
+  "training_npz_available": true,
+  "label_order_verified": true,
+  "manual_press_mode": true,
+  "action_history": true,
+  "squat_reference_ui": false,
+  "tests_skipped": 2,
+  "tests_warnings": 3,
+  "classification_window": 60,
+  "webcam_async_inference": true,
+  "preroll_seconds": 4,
+  "press_video_inputs_tested_historical": [
+    "63474_2.mp4",
+    "64373_2.mp4"
+  ],
+  "current_actual_exercise_video_tested": true,
+  "exercise_session": true,
+  "screen_recording_replay_previous": {
+    "frames": 1461,
+    "approx_fps": 15,
+    "old_counts": {
+      "squat": 1,
+      "overhead_press": 0
+    },
+    "new_counts": {
+      "squat": 6,
+      "overhead_press": 3
+    },
+    "correction_events": 6,
+    "rep_voice_candidates": 9,
+    "independent_accuracy_test": false
+  },
+  "form_quality_replay": {
+    "frames": 1245,
+    "approx_fps": 15,
+    "known_exercise_labels": true,
+    "narrow_press_event_seconds": 30.6,
+    "wrist_to_shoulder_width": 0.595,
+    "squat_rejection_test": "synthetic regression only; screen overlay occlusion",
+    "independent_accuracy_test": false
+  },
+  "windows_audio_backend": "native System.Speech/SAPI WAV and winsound; actual playback not verified",
+  "plank_quality_validation": {
+    "synthetic_cases": 12,
+    "real_plank_video_tested": false,
+    "experimental_thresholds": true,
+    "hold_time_unchanged": true
+  },
+  "voice_compatibility_validation": {
+    "mocked_playback_tests_passed": 2,
+    "older_python_without_snd_sync": true,
+    "full_suite_rerun": false,
+    "previous_full_suite_passed": 115,
+    "actual_windows_audio_tested": false
+  },
+  "speech_cue_tests": {
+    "wording_and_queue_tests_passed": 3,
+    "actual_windows_audio_tested": false
+  }
+}

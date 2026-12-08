@@ -1,0 +1,229 @@
+{
+  "method": "Same 1461 re-extracted screen recording observations and same original model decisions, offline synchronous 15 Hz replay",
+  "crop": [
+    415,
+    151,
+    652,
+    488
+  ],
+  "unmirror": true,
+  "frames": 1461,
+  "old_counts": {
+    "squat": 1,
+    "plank": 0,
+    "overhead_press": 0
+  },
+  "new_counts": {
+    "squat": 6,
+    "plank": 0,
+    "overhead_press": 3
+  },
+  "old_live_screen_observed_counts": {
+    "squat": 2,
+    "overhead_press": 0
+  },
+  "reports": [
+    {
+      "t": 36.867,
+      "exercise": "squat",
+      "rep": 1,
+      "scope": "single_side",
+      "issue_codes": []
+    },
+    {
+      "t": 40.867,
+      "exercise": "squat",
+      "rep": 2,
+      "scope": "single_side",
+      "issue_codes": []
+    },
+    {
+      "t": 45.933,
+      "exercise": "squat",
+      "rep": 3,
+      "scope": "single_side",
+      "issue_codes": []
+    },
+    {
+      "t": 50.2,
+      "exercise": "squat",
+      "rep": 4,
+      "scope": "single_side",
+      "issue_codes": []
+    },
+    {
+      "t": 58.733,
+      "exercise": "squat",
+      "rep": 5,
+      "scope": "single_side",
+      "issue_codes": []
+    },
+    {
+      "t": 61.933,
+      "exercise": "squat",
+      "rep": 6,
+      "scope": "single_side",
+      "issue_codes": [
+        "SQUAT_TRUNK_LEAN",
+        "SQUAT_SHALLOW"
+      ]
+    },
+    {
+      "t": 85.933,
+      "exercise": "overhead_press",
+      "rep": 1,
+      "scope": "motion_only",
+      "issue_codes": []
+    },
+    {
+      "t": 89.333,
+      "exercise": "overhead_press",
+      "rep": 2,
+      "scope": "partial",
+      "issue_codes": [
+        "PRESS_PARTIAL"
+      ]
+    },
+    {
+      "t": 91.733,
+      "exercise": "overhead_press",
+      "rep": 3,
+      "scope": "partial",
+      "issue_codes": [
+        "PRESS_PARTIAL"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "t": 60.867,
+      "exercise": "squat",
+      "code": "SQUAT_TRUNK_LEAN"
+    },
+    {
+      "t": 61.0,
+      "exercise": "squat",
+      "code": "SQUAT_SHALLOW"
+    },
+    {
+      "t": 64.6,
+      "exercise": "squat",
+      "code": "SQUAT_TRUNK_LEAN"
+    },
+    {
+      "t": 73.0,
+      "exercise": "overhead_press",
+      "code": "PRESS_PARTIAL"
+    },
+    {
+      "t": 88.933,
+      "exercise": "overhead_press",
+      "code": "PRESS_PARTIAL"
+    },
+    {
+      "t": 91.4,
+      "exercise": "overhead_press",
+      "code": "PRESS_PARTIAL"
+    }
+  ],
+  "announcement_candidates": [
+    {
+      "t": 36.467,
+      "kind": "start",
+      "message": "스쿼트 동작을 추적합니다."
+    },
+    {
+      "t": 36.867,
+      "kind": "rep",
+      "message": "스쿼트 1회 완료."
+    },
+    {
+      "t": 40.867,
+      "kind": "rep",
+      "message": "스쿼트 2회 완료."
+    },
+    {
+      "t": 45.933,
+      "kind": "rep",
+      "message": "스쿼트 3회 완료."
+    },
+    {
+      "t": 50.2,
+      "kind": "rep",
+      "message": "스쿼트 4회 완료."
+    },
+    {
+      "t": 57.0,
+      "kind": "guidance",
+      "message": "카메라에 몸의 측면이 보이도록 서 주세요."
+    },
+    {
+      "t": 58.733,
+      "kind": "rep",
+      "message": "스쿼트 5회 완료."
+    },
+    {
+      "t": 60.867,
+      "kind": "correction",
+      "message": "하강 구간에서, 몸통 기울기가 설정 기준을 넘었습니다. 상체 기울기를 확인해 주세요."
+    },
+    {
+      "t": 61.0,
+      "kind": "correction",
+      "message": "최저점에서 무릎 굽힘이 설정 기준보다 작습니다. 내려간 깊이를 확인해 주세요."
+    },
+    {
+      "t": 61.933,
+      "kind": "rep",
+      "message": "스쿼트 6회 완료."
+    },
+    {
+      "t": 64.6,
+      "kind": "correction",
+      "message": "하강 구간에서, 몸통 기울기가 설정 기준을 넘었습니다. 상체 기울기를 확인해 주세요."
+    },
+    {
+      "t": 69.667,
+      "kind": "start",
+      "message": "오버헤드 프레스 동작을 추적합니다."
+    },
+    {
+      "t": 73.0,
+      "kind": "correction",
+      "message": "최고점에서 양쪽 팔꿈치를 조금 더 펴 주세요."
+    },
+    {
+      "t": 74.933,
+      "kind": "start",
+      "message": "오버헤드 프레스 동작을 추적합니다."
+    },
+    {
+      "t": 85.933,
+      "kind": "rep",
+      "message": "오버헤드 프레스 1회 완료."
+    },
+    {
+      "t": 88.933,
+      "kind": "correction",
+      "message": "최고점에서 보이는 팔의 팔꿈치 신전 범위를 확인해 주세요."
+    },
+    {
+      "t": 89.333,
+      "kind": "rep",
+      "message": "오버헤드 프레스 2회 완료."
+    },
+    {
+      "t": 91.4,
+      "kind": "correction",
+      "message": "최고점에서 보이는 팔의 팔꿈치 신전 범위를 확인해 주세요."
+    },
+    {
+      "t": 91.733,
+      "kind": "rep",
+      "message": "오버헤드 프레스 3회 완료."
+    }
+  ],
+  "windows_audio_tested": false,
+  "independent_accuracy_test": false,
+  "video_or_landmarks_included": false
+}

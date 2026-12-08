@@ -1,0 +1,10574 @@
+[
+  {
+    "video_id": "32903_8",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "32907_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "32939_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "32964_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "32971_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "32975_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "32977_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "32979_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "32987_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "32990_6",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 24.102840810064933
+    }
+  },
+  {
+    "video_id": "32991_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "32995_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "32996_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33006_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33010_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 44.41637608332689
+    }
+  },
+  {
+    "video_id": "33018_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 38.0184018861408
+    }
+  },
+  {
+    "video_id": "33024_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33025_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33028_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33029_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.804326197821926
+    }
+  },
+  {
+    "video_id": "33031_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33035_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33036_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33044_11",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33045_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33048_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33051_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33052_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33053_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33058_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33063_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 41.16611024178101
+    }
+  },
+  {
+    "video_id": "33071_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33072_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 27.07573993723408
+    }
+  },
+  {
+    "video_id": "33073_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 19.66546895163963
+    }
+  },
+  {
+    "video_id": "33082_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33088_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33090_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33095_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 40.44276289930388
+    }
+  },
+  {
+    "video_id": "33096_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33103_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33104_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33117_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33124_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33127_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33133_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33146_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33151_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33153_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33159_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33166_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33170_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33171_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 27.295675958032845
+    }
+  },
+  {
+    "video_id": "33172_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33176_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33194_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33203_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33205_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33207_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 35.31429529833476
+    }
+  },
+  {
+    "video_id": "33218_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33223_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33229_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 20.341363145965623
+    }
+  },
+  {
+    "video_id": "33233_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33234_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 30.919646701600552
+    }
+  },
+  {
+    "video_id": "33235_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33236_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33238_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33245_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33248_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.05760560840543
+    }
+  },
+  {
+    "video_id": "33253_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33254_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33273_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33277_10",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33279_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33284_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33289_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33290_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33297_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33300_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33301_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33303_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33305_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33316_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33322_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33329_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33330_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33334_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33345_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33348_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33357_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33364_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33367_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33373_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33374_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33375_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33384_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33387_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33388_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33406_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 23.44021703544756
+    }
+  },
+  {
+    "video_id": "33417_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33419_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33425_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33427_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33430_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33432_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33433_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33440_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33454_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33461_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33466_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33468_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33483_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33485_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33491_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33499_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33503_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33511_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33513_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33532_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33540_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33547_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33552_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33554_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33555_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33561_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33565_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33576_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33577_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33584_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33591_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 30.844726796117385
+    }
+  },
+  {
+    "video_id": "33594_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33596_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 35.76411784429909
+    }
+  },
+  {
+    "video_id": "33599_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33601_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33603_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33608_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33626_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33628_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 43.7026051091046
+    }
+  },
+  {
+    "video_id": "33630_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 35.62010837483291
+    }
+  },
+  {
+    "video_id": "33634_10",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33641_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33643_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33648_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33652_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33654_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33658_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33659_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33660_8",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33663_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33666_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33667_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33671_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 36.31956871669985
+    }
+  },
+  {
+    "video_id": "33675_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33676_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33691_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33725_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33726_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33729_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33735_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33736_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 26.715505143624732
+    }
+  },
+  {
+    "video_id": "33742_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33747_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33752_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33758_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33765_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33775_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33777_8",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33786_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33791_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33793_6",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33805_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33809_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33816_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33819_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33824_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33827_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 45.845861647547906
+    }
+  },
+  {
+    "video_id": "33838_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33839_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33843_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33844_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33845_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33847_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 20.94448962726862
+    }
+  },
+  {
+    "video_id": "33850_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33860_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33868_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33876_9",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33877_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33881_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33882_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33883_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33884_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33891_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33919_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.21904226439608
+    }
+  },
+  {
+    "video_id": "33921_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 27.07573993723408
+    }
+  },
+  {
+    "video_id": "33924_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33933_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33934_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.05760560840543
+    }
+  },
+  {
+    "video_id": "33937_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33938_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33943_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33944_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33947_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "33948_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33950_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33957_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33959_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33961_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "33966_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36015_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36021_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36025_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36035_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36037_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36041_6",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36043_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36046_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36049_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36058_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36077_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36081_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36083_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.410532009633172
+    }
+  },
+  {
+    "video_id": "36085_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36088_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36091_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36092_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36093_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36107_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36110_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36113_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36124_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36129_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36131_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36133_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36138_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 33.469521675506265
+    }
+  },
+  {
+    "video_id": "36143_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36145_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36150_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36154_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36155_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36158_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36165_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36166_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36170_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36186_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36190_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36206_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36212_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36221_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36222_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36224_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36233_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36236_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36238_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36240_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36243_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36254_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36257_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36258_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36261_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36264_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36269_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36271_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36276_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36288_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36289_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36292_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36295_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36308_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36309_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36324_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36325_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36329_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36345_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36350_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36351_11",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36354_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36358_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36359_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36360_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 31.95368950828243
+    }
+  },
+  {
+    "video_id": "36362_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36365_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36371_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36373_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36375_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.959622692202856
+    }
+  },
+  {
+    "video_id": "36389_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36399_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36408_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36431_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36434_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36449_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 22.440377717521617
+    }
+  },
+  {
+    "video_id": "36450_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36453_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36464_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36471_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36474_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36475_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36477_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36478_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36493_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36497_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36499_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36501_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36502_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36504_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36506_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36511_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36533_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36534_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36544_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36548_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36552_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36563_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36584_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36585_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36586_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36598_10",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36599_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36602_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36613_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36614_10",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36627_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36638_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36640_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36644_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36653_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36654_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36663_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36667_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36669_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36672_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36679_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36680_12",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36687_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36706_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36709_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36718_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36730_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36731_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36732_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36738_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36740_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36745_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36746_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36748_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36759_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36761_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36769_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36777_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36784_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36788_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 32.244942415667175
+    }
+  },
+  {
+    "video_id": "36796_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.918283962824255
+    }
+  },
+  {
+    "video_id": "36808_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36809_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36810_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36819_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36821_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 49.11056835154103
+    }
+  },
+  {
+    "video_id": "36823_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36828_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36833_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36835_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36836_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36839_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36848_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36858_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36865_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36873_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36880_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36885_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36887_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36889_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36897_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36898_6",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36899_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36900_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36907_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36910_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36911_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36915_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36926_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36930_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36938_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36940_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36943_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36947_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36953_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 28.078486811298063
+    }
+  },
+  {
+    "video_id": "36954_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36963_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36964_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36965_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36968_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36971_9",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36974_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36975_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36977_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36978_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36979_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36980_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36983_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "36984_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36990_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36991_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "36997_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37000_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37022_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37036_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37037_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37038_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37039_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37040_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37041_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37042_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37043_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37044_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37045_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37047_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37048_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37049_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37050_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37051_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37052_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37053_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37054_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37055_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37056_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37057_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37058_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37067_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37069_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37070_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37072_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37073_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37076_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37080_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37081_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37083_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37092_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.78123289161778
+    }
+  },
+  {
+    "video_id": "37093_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37094_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37095_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37099_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37100_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37105_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37108_11",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37114_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37117_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37120_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37121_13",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37122_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37131_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37135_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37137_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37139_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37145_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37151_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37164_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37165_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37172_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37173_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37179_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37180_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37193_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37196_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37197_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37203_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 46.856086820156115
+    }
+  },
+  {
+    "video_id": "37205_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 35.93153032529713
+    }
+  },
+  {
+    "video_id": "37214_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37215_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37219_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37223_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37224_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 38.3383212443572
+    }
+  },
+  {
+    "video_id": "37238_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37242_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37249_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37250_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37251_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37261_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37262_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37265_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37278_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37286_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37287_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37292_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37295_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37304_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 19.04302228356791
+    }
+  },
+  {
+    "video_id": "37305_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37327_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37337_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37340_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37342_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37351_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37362_7",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37367_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37371_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37376_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37389_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37394_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37400_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37403_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37405_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37410_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37412_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37413_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37423_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37427_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37428_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37429_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37430_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37432_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37448_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37453_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37455_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37456_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37457_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37460_16",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37471_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37474_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37478_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37483_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37485_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37490_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37491_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37498_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37499_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37500_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37504_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37508_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37517_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37521_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 17.521736312087185
+    }
+  },
+  {
+    "video_id": "37524_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37526_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37527_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37531_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37535_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37547_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37556_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37561_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37568_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37576_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37580_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37582_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37586_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37587_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37589_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37596_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37597_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37603_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37609_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37611_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37615_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37618_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37619_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37630_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37640_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37643_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 34.906302670197896
+    }
+  },
+  {
+    "video_id": "37653_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37662_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37663_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 46.00370949408447
+    }
+  },
+  {
+    "video_id": "37664_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37665_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37670_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37673_12",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37676_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37682_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 28.213577644139598
+    }
+  },
+  {
+    "video_id": "37691_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37694_9",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37697_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37701_14",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37709_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37714_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37720_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37722_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37723_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37732_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37741_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37755_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37756_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37757_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37761_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37772_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 16.516534430536723
+    }
+  },
+  {
+    "video_id": "37773_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37774_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37782_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37788_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37791_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37795_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37799_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37803_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37805_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37812_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37815_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37819_8",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 22.248941431000286
+    }
+  },
+  {
+    "video_id": "37820_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37823_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37824_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37839_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37840_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37842_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37844_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37858_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37859_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37861_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37864_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37872_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37880_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 42.10065856874081
+    }
+  },
+  {
+    "video_id": "37885_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 26.552916882419417
+    }
+  },
+  {
+    "video_id": "37895_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37902_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37904_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37906_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37908_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37915_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37917_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37927_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37935_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37936_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "37941_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37958_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37970_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37973_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37976_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37979_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37980_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37987_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37994_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37997_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "37998_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38000_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "38001_14",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38008_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "38011_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "38018_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38023_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38028_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38029_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "38032_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38035_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38040_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38045_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38057_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38060_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38061_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "38090_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "38091_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38092_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38093_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38094_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "38095_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38096_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "38097_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 18.81455549711098
+    }
+  },
+  {
+    "video_id": "38098_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38099_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "38100_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38101_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38102_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38103_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38104_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "38105_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38106_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38107_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38108_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38109_14",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "38110_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38111_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "38112_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38113_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "38114_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 38.12062332707478
+    }
+  },
+  {
+    "video_id": "38115_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "45823_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "45844_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "45879_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "45890_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "45919_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 31.933732599397338
+    }
+  },
+  {
+    "video_id": "45944_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "45945_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "45946_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 32.87832619811987
+    }
+  },
+  {
+    "video_id": "45950_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "45952_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "45954_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "45959_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "45968_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "45970_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "45973_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "45984_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "45986_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46003_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46007_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46010_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46026_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46029_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46035_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46036_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46039_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46043_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46047_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46051_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46057_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46064_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46067_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46073_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46076_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46081_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 36.79209688342896
+    }
+  },
+  {
+    "video_id": "46082_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46087_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46091_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46093_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46095_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46100_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46101_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46103_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46108_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46109_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46133_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46134_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46136_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46146_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46156_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46159_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 38.251551312080096
+    }
+  },
+  {
+    "video_id": "46160_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 15.921701140659845
+    }
+  },
+  {
+    "video_id": "46165_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46167_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46174_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46178_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46183_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46185_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46186_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 46.70502225755407
+    }
+  },
+  {
+    "video_id": "46187_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46191_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46205_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46207_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46209_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46210_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46213_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46216_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46217_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 46.4499773001027
+    }
+  },
+  {
+    "video_id": "46220_7",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46221_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46230_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46233_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46239_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46247_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46248_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46252_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46259_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46261_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46264_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 43.765224158864505
+    }
+  },
+  {
+    "video_id": "46278_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46280_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46284_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46286_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46289_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46295_53",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46302_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46305_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46307_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 26.830267094172946
+    }
+  },
+  {
+    "video_id": "46308_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46311_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46312_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46316_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46319_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46327_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46332_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 43.463308249547566
+    }
+  },
+  {
+    "video_id": "46334_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46341_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46342_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46348_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46356_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46359_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46365_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46367_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46372_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 26.687412642792207
+    }
+  },
+  {
+    "video_id": "46376_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46380_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46382_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 38.72254052247202
+    }
+  },
+  {
+    "video_id": "46385_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46396_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46406_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46407_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46410_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46412_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46413_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46417_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46424_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46435_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 31.71730192132513
+    }
+  },
+  {
+    "video_id": "46438_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46445_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46448_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46449_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46462_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46465_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46466_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46470_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46480_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46482_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46484_11",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46494_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46499_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46502_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46504_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46506_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46507_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46509_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46522_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46526_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46529_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46530_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46537_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46546_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46549_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46550_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46558_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46559_11",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46569_11",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46570_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46571_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 28.70392115726717
+    }
+  },
+  {
+    "video_id": "46572_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 35.80478742229002
+    }
+  },
+  {
+    "video_id": "46579_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46583_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 18.376888541076084
+    }
+  },
+  {
+    "video_id": "46587_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46610_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46616_20",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46619_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46620_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46621_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.432604036104657
+    }
+  },
+  {
+    "video_id": "46626_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46627_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46628_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46648_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46651_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46654_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46655_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46660_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 33.296005157459845
+    }
+  },
+  {
+    "video_id": "46667_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46669_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46677_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46684_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46685_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46701_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46706_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46709_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46714_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46723_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46724_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46725_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46726_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46732_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46734_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46749_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46755_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46758_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46762_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46772_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46773_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 25.096760912733053
+    }
+  },
+  {
+    "video_id": "46774_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46777_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46779_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46782_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46787_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46810_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46820_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46827_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46839_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46850_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46856_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46865_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46868_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 43.26661578931737
+    }
+  },
+  {
+    "video_id": "46869_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46876_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46877_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46881_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46889_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46895_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46896_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46900_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46904_6",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46909_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46914_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46916_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46921_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46923_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46939_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46946_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46958_6",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "46984_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "46986_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47003_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47004_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47014_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 26.715679034972023
+    }
+  },
+  {
+    "video_id": "47017_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47018_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47019_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47020_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47021_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47022_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47048_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47050_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47054_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47057_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 18.871247034877825
+    }
+  },
+  {
+    "video_id": "47080_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47093_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47099_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47107_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47112_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47117_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47124_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47128_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47130_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47134_8",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47138_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47140_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47145_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 33.12623195512676
+    }
+  },
+  {
+    "video_id": "47151_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47153_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47168_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47186_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47193_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47194_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47199_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47205_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 49.466544898654504
+    }
+  },
+  {
+    "video_id": "47209_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47223_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47224_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47227_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 34.48561233915178
+    }
+  },
+  {
+    "video_id": "47234_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47239_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47243_15",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47248_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47251_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47257_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47272_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47274_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47276_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47277_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47278_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47279_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47287_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47288_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47295_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47300_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47305_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47315_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47320_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47321_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47326_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47327_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47341_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47346_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47347_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47351_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47352_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47370_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47372_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 30.091904856933922
+    }
+  },
+  {
+    "video_id": "47376_13",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47396_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47403_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47415_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47419_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47423_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47427_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47436_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47437_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47438_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47453_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47458_9",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 24.32403061834811
+    }
+  },
+  {
+    "video_id": "47459_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47466_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47476_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47478_7",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47479_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47483_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47485_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47487_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47501_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47514_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 5.099042092463275
+    }
+  },
+  {
+    "video_id": "47519_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47523_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47525_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47527_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47531_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47534_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47535_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47544_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47548_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47559_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47565_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47569_11",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47570_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47576_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47578_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47582_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47587_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47589_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47591_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47594_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47599_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47614_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47619_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 41.05319900316653
+    }
+  },
+  {
+    "video_id": "47631_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47636_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47642_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47645_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47646_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47649_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47650_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47658_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47666_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47672_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47674_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47679_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47681_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47693_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47695_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47703_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 28.340691050764725
+    }
+  },
+  {
+    "video_id": "47716_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47717_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47719_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47732_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 52.99654859914243
+    }
+  },
+  {
+    "video_id": "47733_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47735_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47739_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47742_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47744_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 22.44591798805812
+    }
+  },
+  {
+    "video_id": "47750_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47760_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47779_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47789_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47790_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47794_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47795_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47808_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47811_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47814_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47816_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47818_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47827_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 40.4028973027101
+    }
+  },
+  {
+    "video_id": "47828_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47829_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47833_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47839_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47861_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47862_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47866_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47869_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47870_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47871_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47876_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47877_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47878_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47880_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47881_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47886_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47901_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47909_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47910_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47919_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47921_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 44.64704890900322
+    }
+  },
+  {
+    "video_id": "47922_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47931_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47935_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47940_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 35.68835636046443
+    }
+  },
+  {
+    "video_id": "47942_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47944_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47946_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47950_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47959_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47960_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47966_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47969_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47977_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "47985_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47987_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "47991_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48001_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48004_12",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48007_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48019_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48020_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 32.07136055141569
+    }
+  },
+  {
+    "video_id": "48023_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48027_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 41.65415319594922
+    }
+  },
+  {
+    "video_id": "48030_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48031_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48032_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48033_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48035_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48037_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48046_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48047_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48054_13",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48059_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 42.0836941968535
+    }
+  },
+  {
+    "video_id": "48063_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48068_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48074_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48079_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48081_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48092_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48093_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 37.85081726624648
+    }
+  },
+  {
+    "video_id": "48101_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48102_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48103_8",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48104_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 33.128139362370895
+    }
+  },
+  {
+    "video_id": "48105_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48106_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48110_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48115_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48121_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48122_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48135_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48141_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48143_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48144_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48148_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48154_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48163_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48175_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48176_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48179_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48181_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48183_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48187_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48208_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48209_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48225_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48238_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48240_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48243_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48246_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48247_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48248_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48250_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48260_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48261_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 25.179223175928435
+    }
+  },
+  {
+    "video_id": "48263_10",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48265_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48281_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48282_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48292_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48293_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48294_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48297_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48298_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48301_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48302_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48305_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48311_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48312_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48314_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48323_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48331_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48343_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48347_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48361_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48367_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48371_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48372_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48374_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48375_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48379_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48380_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48382_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48389_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48394_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48397_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48401_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48410_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48414_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48427_9",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48433_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48437_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48439_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48445_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48451_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48459_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48460_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48464_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48465_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48469_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48476_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48483_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48484_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48493_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48494_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48503_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48504_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48509_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48510_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48512_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48514_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48515_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48517_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48524_7",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48537_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48539_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48542_12",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48547_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48548_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48549_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48563_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48573_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48575_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48587_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48593_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48601_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48602_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48608_10",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48618_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48621_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48624_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48635_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48638_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48639_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48642_10",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48646_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48651_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48652_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48654_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48658_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 32.82394827643909
+    }
+  },
+  {
+    "video_id": "48659_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48660_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48669_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48673_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48676_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48681_7",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48683_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48687_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48695_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48697_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 29.241342645321538
+    }
+  },
+  {
+    "video_id": "48705_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48713_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48718_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48720_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48724_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48725_10",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48727_8",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48728_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48733_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48744_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48746_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48754_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48762_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48763_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48769_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48771_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48783_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48787_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48802_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48809_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48816_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48817_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 64.34587272906852
+    }
+  },
+  {
+    "video_id": "48821_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48826_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48834_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48840_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48842_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 22.526974688694246
+    }
+  },
+  {
+    "video_id": "48844_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 44.66294367839032
+    }
+  },
+  {
+    "video_id": "48851_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48852_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48853_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 20.705885478685143
+    }
+  },
+  {
+    "video_id": "48858_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48859_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48863_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48867_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 43.6078280436287
+    }
+  },
+  {
+    "video_id": "48890_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48911_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48917_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48933_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "48952_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48970_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48973_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 30.028618907251783
+    }
+  },
+  {
+    "video_id": "48979_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48980_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48986_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 28.588740985680058
+    }
+  },
+  {
+    "video_id": "48992_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "48993_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49000_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49001_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49006_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49017_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49042_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49045_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49048_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49052_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49053_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49055_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49060_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49066_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49067_9",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49070_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49073_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49085_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49091_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49098_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49101_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49106_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49123_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49124_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 29.260154331487954
+    }
+  },
+  {
+    "video_id": "49125_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49126_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49127_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49132_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49133_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49138_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49140_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 22.037314308368433
+    }
+  },
+  {
+    "video_id": "49143_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49144_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49147_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 32.40618235732772
+    }
+  },
+  {
+    "video_id": "49150_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49155_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49160_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49161_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 13.681186731717597
+    }
+  },
+  {
+    "video_id": "49165_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49167_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49174_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49175_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49176_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49177_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49178_11",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49182_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49191_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49195_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49197_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49203_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49204_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49205_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49211_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49221_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49224_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49228_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49229_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49233_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49234_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49236_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49240_14",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49245_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49250_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49254_8",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49255_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49268_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49269_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49286_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49289_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49291_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 30.896985707086987
+    }
+  },
+  {
+    "video_id": "49293_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49294_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49295_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49309_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49318_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49321_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49322_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49325_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.73908514189738
+    }
+  },
+  {
+    "video_id": "49338_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49342_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49343_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49351_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49353_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49355_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49359_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49363_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49364_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49372_10",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49377_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 40.59391084139706
+    }
+  },
+  {
+    "video_id": "49382_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49385_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49387_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 53.48433466865138
+    }
+  },
+  {
+    "video_id": "49399_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49402_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49406_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49408_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49431_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 30.626817287670928
+    }
+  },
+  {
+    "video_id": "49435_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49436_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49444_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49456_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49474_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49478_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49484_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49489_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49490_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49493_12",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49509_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49515_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.374099115588848
+    }
+  },
+  {
+    "video_id": "49516_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49520_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49523_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49526_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49527_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49532_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49534_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49536_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49539_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49543_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49547_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49548_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49557_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49563_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49565_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49567_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49569_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49575_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 20.924078407518646
+    }
+  },
+  {
+    "video_id": "49577_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 27.02168248224592
+    }
+  },
+  {
+    "video_id": "49586_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49594_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49596_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49599_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49600_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49609_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 29.855876379481266
+    }
+  },
+  {
+    "video_id": "49618_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49623_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49626_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49628_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49629_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49631_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49637_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49642_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49646_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49655_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49661_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49663_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 26.764526098605945
+    }
+  },
+  {
+    "video_id": "49669_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49670_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 56.9322572960048
+    }
+  },
+  {
+    "video_id": "49694_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49704_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49705_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49708_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49712_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49715_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49716_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49722_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49724_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49733_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49734_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49736_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49746_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49769_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49770_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49789_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49802_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49807_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49813_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49817_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49832_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49833_11",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49834_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49837_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49848_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 27.525057609498898
+    }
+  },
+  {
+    "video_id": "49857_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49859_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49863_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49864_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49868_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49881_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49891_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49892_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 11.353147486941628
+    }
+  },
+  {
+    "video_id": "49897_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49900_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49908_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49918_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49921_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49926_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 13.09751323810067
+    }
+  },
+  {
+    "video_id": "49929_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49932_8",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49943_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49945_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 29.45822116693004
+    }
+  },
+  {
+    "video_id": "49947_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.209330523462953
+    }
+  },
+  {
+    "video_id": "49949_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49954_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49956_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49957_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49968_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49971_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49975_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "49977_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49980_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49986_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "49998_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50001_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50002_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50004_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50008_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50024_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50027_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50032_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50033_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50035_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50037_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50041_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50044_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50048_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50049_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50051_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50060_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50063_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50071_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50073_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50081_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50091_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50099_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50111_9",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50113_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50114_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50115_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50118_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50121_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50122_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50131_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50134_7",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50135_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50137_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50171_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50172_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50174_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50176_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50185_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50198_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50201_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50202_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50204_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50205_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50210_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50214_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50215_21",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50218_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 33.091578927170794
+    }
+  },
+  {
+    "video_id": "50222_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50224_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50229_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 20.346025984398203
+    }
+  },
+  {
+    "video_id": "50238_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50241_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50242_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50258_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50262_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50264_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50278_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50279_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50280_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50282_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50284_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 36.92061304769538
+    }
+  },
+  {
+    "video_id": "50300_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50309_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50312_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50320_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50325_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50326_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50327_12",
+    "label": "squat",
+    "split": "validation",
+    "values": {
+      "trunk_lean": 21.780524789642886
+    }
+  },
+  {
+    "video_id": "50331_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50335_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50342_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50343_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50352_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50357_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50359_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50360_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50367_4",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50370_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50373_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50395_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50400_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50406_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50414_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50418_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50423_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50427_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50428_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50435_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50436_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50438_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50462_7",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50471_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50477_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50481_9",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50489_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50492_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50499_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50501_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50504_8",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50505_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50512_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50515_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50520_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50522_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50530_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50534_16",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50544_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50550_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50551_10",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50559_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50561_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 21.527865981797756
+    }
+  },
+  {
+    "video_id": "50571_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50575_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50578_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50579_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50581_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50582_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50583_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50588_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50590_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50591_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50599_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 20.82121041198325
+    }
+  },
+  {
+    "video_id": "50601_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50606_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50610_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50611_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50617_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50619_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50622_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50624_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50631_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50633_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50635_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50636_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50651_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 34.02591643478387
+    }
+  },
+  {
+    "video_id": "50653_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50655_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50705_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50706_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50709_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50717_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50739_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 29.664026868796533
+    }
+  },
+  {
+    "video_id": "50743_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50745_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50749_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 26.214147753213403
+    }
+  },
+  {
+    "video_id": "50750_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50751_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50758_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50762_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50772_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50787_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50790_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50796_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50805_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50807_3",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50810_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50813_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50816_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50818_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50822_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50823_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50824_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50825_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50826_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50827_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50828_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50829_11",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50830_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50831_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50832_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 24.182211684073437
+    }
+  },
+  {
+    "video_id": "50833_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50834_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50835_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 40.855668383685305
+    }
+  },
+  {
+    "video_id": "50836_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50837_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 23.465434647307436
+    }
+  },
+  {
+    "video_id": "50838_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50839_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50840_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50841_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50842_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50843_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50844_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50845_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50847_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50848_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50849_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50850_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50851_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50852_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50853_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50854_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50855_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50856_1",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50857_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50858_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50859_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50860_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50861_5",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50862_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50863_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50864_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 19.003174294778226
+    }
+  },
+  {
+    "video_id": "50865_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50866_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50867_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50868_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50869_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "50870_2",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "50871_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "plank_1",
+    "label": "plank",
+    "split": "validation",
+    "values": {
+      "hip_sag": -0.10106736536871175,
+      "hip_high": 0.18958419195719842,
+      "support_offset": 0.1474430131291498
+    }
+  },
+  {
+    "video_id": "plank_2",
+    "label": "plank",
+    "split": "calibration",
+    "values": {
+      "hip_sag": -0.12620855018101698,
+      "hip_high": 0.5279779983166197,
+      "support_offset": 0.18024003383655046
+    }
+  },
+  {
+    "video_id": "plank_3",
+    "label": "plank",
+    "split": "calibration",
+    "values": {
+      "hip_sag": -0.14203058619465475,
+      "hip_high": 0.30467180877043837,
+      "support_offset": 0.23229282005226787
+    }
+  },
+  {
+    "video_id": "plank_4",
+    "label": "plank",
+    "split": "calibration",
+    "values": {
+      "hip_sag": -0.14525056026058428,
+      "hip_high": 0.2155547254658892,
+      "support_offset": 0.2211939180642729
+    }
+  },
+  {
+    "video_id": "plank_5",
+    "label": "plank",
+    "split": "calibration",
+    "values": {
+      "hip_sag": 0.10094430758303669,
+      "hip_high": 0.07979463939131354,
+      "support_offset": 0.05829802186094952
+    }
+  },
+  {
+    "video_id": "plank_6",
+    "label": "plank",
+    "split": "calibration",
+    "values": {
+      "hip_sag": -0.15981209059407814,
+      "hip_high": 0.20616708623825017,
+      "support_offset": 0.10860628979514203
+    }
+  },
+  {
+    "video_id": "plank_7",
+    "label": "plank",
+    "split": "calibration",
+    "values": {
+      "hip_sag": -0.07916712322326078,
+      "hip_high": 0.232398139811673,
+      "support_offset": 0.09258328766302341
+    }
+  },
+  {
+    "video_id": "squat_1",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_10",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_11",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "squat_12",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_13",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_14",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_15",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "squat_17",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_18",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_19",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_2",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_20",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_21",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_22",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_23",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_24",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_25",
+    "label": "squat",
+    "split": "validation",
+    "values": {}
+  },
+  {
+    "video_id": "squat_26",
+    "label": "squat",
+    "split": "calibration",
+    "values": {
+      "trunk_lean": 17.45631116698213
+    }
+  },
+  {
+    "video_id": "squat_27",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_28",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_3",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_4",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_5",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_6",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_8",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  },
+  {
+    "video_id": "squat_9",
+    "label": "squat",
+    "split": "calibration",
+    "values": {}
+  }
+]

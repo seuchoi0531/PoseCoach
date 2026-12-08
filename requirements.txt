@@ -1,0 +1,8 @@
+# Python 3.11 or 3.12 (64-bit). MediaPipe Solutions is intentionally pinned.
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+jax==0.7.1
+jaxlib==0.7.1
+Pillow>=10.4,<14
+pyttsx3==2.99

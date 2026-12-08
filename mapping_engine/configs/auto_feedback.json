@@ -1,0 +1,42 @@
+{
+  "source": "MIXED_TRAINING_REFERENCE_AND_CONFIGURED_RULES",
+  "squat_guard": {
+    "ankle_height_gap": 0.25,
+    "knee_asymmetry": 35.0
+  },
+  "plank": {
+    "hip_sag": 0.106,
+    "hip_high": 0.12,
+    "support_offset": 0.28,
+    "body_line_min": 165.0,
+    "knee_min": 165.0,
+    "horizontal_max": 15.0,
+    "upper_arm_error_max": 15.0,
+    "elbow_error_max": 20.0,
+    "head_offset_max": 0.2,
+    "dwell_sec": 0.45
+  },
+  "overhead_press": {
+    "top_elbow_min": 155.0,
+    "wrist_height_gap": 0.22,
+    "elbow_asymmetry": 25.0,
+    "trunk_lateral": 0.18,
+    "wrist_width_min": 0.8,
+    "elbow_width_min": 0.85
+  },
+  "rule_sources": {
+    "PLANK_HIP_SAG": "TRAINING_REFERENCE_PROVISIONAL_SMALL_SAMPLE",
+    "PLANK_HIP_HIGH": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA",
+    "PLANK_SUPPORT": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA",
+    "PRESS_PARTIAL": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA",
+    "PRESS_ASYMMETRY": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA",
+    "PRESS_ELBOW_ASYMMETRY": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA",
+    "PRESS_LATERAL": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA",
+    "PRESS_NARROW_GRIP": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA",
+    "PLANK_BODY_BEND": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA",
+    "PLANK_KNEE_BEND": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA",
+    "PLANK_HORIZONTAL": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA",
+    "PLANK_ELBOW_BEND": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA",
+    "PLANK_HEAD_ALIGNMENT": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA"
+  }
+}

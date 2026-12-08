@@ -1,0 +1,131 @@
+[
+  {
+    "file": "63474_2.mp4",
+    "mode": "auto",
+    "frames": 82,
+    "first_stable_press_sec": 2.466666666666667,
+    "counts": {
+      "squat": 0,
+      "plank": 0,
+      "overhead_press": 0
+    },
+    "reports": [],
+    "issues": [],
+    "last_decision": {
+      "label": "overhead_press",
+      "stable": true,
+      "confidence": 0.9295572260219409,
+      "timestamp": 2.6333333333333333,
+      "reason": null,
+      "probabilities": {
+        "overhead_press": 0.9295572260219409,
+        "plank": 0.013594344305343911,
+        "idle": 0.039849896486610206,
+        "squat": 0.016998536037362455
+      },
+      "retained": false,
+      "candidate": "overhead_press"
+    }
+  },
+  {
+    "file": "63474_2.mp4",
+    "mode": "overhead_press",
+    "frames": 82,
+    "first_stable_press_sec": 2.466666666666667,
+    "counts": {
+      "squat": 0,
+      "plank": 0,
+      "overhead_press": 1
+    },
+    "reports": [
+      {
+        "type": "report",
+        "report": {
+          "exercise": "overhead_press",
+          "rep": 1,
+          "duration_sec": 1.3,
+          "issues": [],
+          "dtw": {
+            "valid": false,
+            "reason": "NO_REAL_REFERENCE"
+          },
+          "threshold_source": "MIXED_TRAINING_REFERENCE_AND_CONFIGURED_RULES",
+          "feedback_scope": "motion_only",
+          "tracked_side": "right"
+        }
+      }
+    ],
+    "issues": [],
+    "last_decision": {
+      "label": "overhead_press",
+      "stable": true,
+      "confidence": 0.9295572260219409,
+      "timestamp": 2.6333333333333333,
+      "reason": null,
+      "probabilities": {
+        "overhead_press": 0.9295572260219409,
+        "plank": 0.013594344305343911,
+        "idle": 0.039849896486610206,
+        "squat": 0.016998536037362455
+      },
+      "retained": false,
+      "candidate": "overhead_press"
+    }
+  },
+  {
+    "file": "64373_2.mp4",
+    "mode": "auto",
+    "frames": 119,
+    "first_stable_press_sec": 2.466666666666667,
+    "counts": {
+      "squat": 0,
+      "plank": 0,
+      "overhead_press": 0
+    },
+    "reports": [],
+    "issues": [],
+    "last_decision": {
+      "label": "overhead_press",
+      "stable": true,
+      "confidence": 0.9295544096597246,
+      "timestamp": 3.8,
+      "reason": null,
+      "probabilities": {
+        "overhead_press": 0.9295544096597246,
+        "plank": 0.014410344008840023,
+        "idle": 0.04158403678855601,
+        "squat": 0.01445121167228645
+      },
+      "retained": false,
+      "candidate": "overhead_press"
+    }
+  },
+  {
+    "file": "64373_2.mp4",
+    "mode": "overhead_press",
+    "frames": 119,
+    "first_stable_press_sec": 2.466666666666667,
+    "counts": {
+      "squat": 0,
+      "plank": 0,
+      "overhead_press": 0
+    },
+    "reports": [],
+    "issues": [],
+    "last_decision": {
+      "label": "overhead_press",
+      "stable": true,
+      "confidence": 0.9295544096597246,
+      "timestamp": 3.8,
+      "reason": null,
+      "probabilities": {
+        "overhead_press": 0.9295544096597246,
+        "plank": 0.014410344008840023,
+        "idle": 0.04158403678855601,
+        "squat": 0.01445121167228645
+      },
+      "retained": false,
+      "candidate": "overhead_press"
+    }
+  }
+]
