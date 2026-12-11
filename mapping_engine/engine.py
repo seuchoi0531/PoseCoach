@@ -3,7 +3,7 @@ from collections import deque
 import json
 import math
 import numpy as np
-from .features import extract_features
+from .features import extract_features, SIDES
 from .specs import ROOT, load_spec
 from .dtw import compare
 
@@ -38,9 +38,11 @@ class MappingEngine:
         self.neutral_samples = deque(maxlen=90)
         self.neutral_anchor = None
         self.neutral_height = None
+        self.neutral_scale = None
         self.standing_since = self.start_since = self.turn_since = self.return_since = None
         self.rep_samples = []
         self.rep_issues = []
+        self.reject_rep = False
         self.peak_record = None
         self.peak_progress = 0.
         self.invalid_in_rep = 0
@@ -59,7 +61,7 @@ class MappingEngine:
         phase = 'peak' if event == 'PEAK_CONFIRMED' else self.phase
         out = dict(frame=self.frame_num,timestamp=round(t,3),exercise=self.exercise,
                    valid=obs['valid'],reason=obs['reason'],side=obs['side'],phase=phase,
-                   phase_label=self.spec['phase']['labels'].get(phase,phase),progress=p,
+                   phase_label='반복 제외 · 자세 오류' if phase=='complete' and self.reject_rep else self.spec['phase']['labels'].get(phase,phase),progress=p,
                    values=obs['values'],rep=self.rep_num,completed_reps=self.completed_reps,
                    armed=self.armed,event=event,issues=issues or [],report=report,
                    landmarks=obs['landmarks'],reference_available=self.reference is not None,
@@ -118,8 +120,8 @@ class MappingEngine:
             dtw=dict(valid=False,reason='INSUFFICIENT_VALID_SEQUENCE')
         else:
             dtw=compare(self.reference['frames'],rows,self.spec['dtw_features'])
-        self.completed_reps+=1
-        report=dict(exercise=self.exercise,rep=self.rep_num,completed_rep=self.completed_reps,
+        if not self.reject_rep:self.completed_reps+=1
+        report=dict(counted=not self.reject_rep, form_status='rejected' if self.reject_rep else 'correction_needed' if self.rep_issues else 'no_detected_issue',exercise=self.exercise,rep=self.rep_num,completed_rep=self.completed_reps,
                     duration_sec=round(t-self.start_t,2),start_frame=self.rep_samples[0]['frame'],
                     end_frame=self.frame_num,valid_ratio=round(ratio,3),issues=list(self.rep_issues),
                     min_knee_angle=round(self.peak_record['values']['knee_angle'],2),
@@ -166,6 +168,13 @@ class MappingEngine:
         vals=self.filtered.copy()
         obs['values']=vals
         knee=vals['knee_angle']; height_rel=vals['hip_ankle_height']
+        # Use a fixed neutral torso length for phase height only. Per-frame
+        # torso foreshortening during a leaning squat must not hide hip descent.
+        ix=SIDES[obs['side']];points=np.asarray(landmarks)[:,:2]*[width,height]
+        raw_height=points[ix['ankle'],1]-points[ix['hip'],1]
+        torso=np.linalg.norm(points[ix['shoulder']]-points[ix['hip']])
+        if self.neutral_scale is not None and self.armed:
+            height_rel=raw_height/self.neutral_scale
         if not self.armed:
             stable=knee>=155 and vals['trunk_lean']<40
             if stable:
@@ -174,7 +183,9 @@ class MappingEngine:
                 if t-self.standing_since>=.35 and np.ptp(list(self.neutral_samples)[-10:])<10:
                     self.armed=True;self.wait_for_reset=False
                     self.neutral_anchor=float(np.median(self.neutral_samples))
-                    self.neutral_height=height_rel
+                    self.neutral_scale=max(torso,1.)
+                    self.neutral_height=raw_height/self.neutral_scale
+                    height_rel=self.neutral_height
                     self.side=obs['side']
             else:
                 self.standing_since=None;self.neutral_samples.clear()
@@ -188,7 +199,7 @@ class MappingEngine:
                 if self.start_since is None:self.start_since=t
                 if t-self.start_since>=.08:
                     self.phase='outgoing';self.rep_num+=1
-                    self.start_t=t;self.rep_samples=[];self.rep_issues=[]
+                    self.start_t=t;self.rep_samples=[];self.rep_issues=[];self.reject_rep=False
                     self.peak_record=None;self.peak_progress=0
                     self.invalid_in_rep=0;self.emitted_codes.clear();self.breach_since.clear()
                     self.return_since=self.turn_since=None
@@ -200,17 +211,30 @@ class MappingEngine:
                 return self._snapshot(obs,t,p,event='REPETITION_ABORTED_TIMEOUT')
             if self.peak_record is None or knee<self.peak_record['values']['knee_angle']:
                 self.peak_progress=max(p,self.peak_progress)
-                self.peak_record=dict(frame=self.frame_num,t=t,values=vals.copy(),obs=obs.copy())
+                self.peak_record=dict(frame=self.frame_num,t=t,values=vals.copy(),motion_height=height_rel,obs=obs.copy())
             if self.phase=='outgoing':
                 turned=(self.neutral_anchor-self.peak_record['values']['knee_angle']>=15
                         and p<self.peak_progress-.055
-                        and height_rel>self.peak_record['values']['hip_ankle_height']+.015)
+                        and height_rel>self.peak_record['motion_height']+.015)
                 if turned:
                     if self.turn_since is None:self.turn_since=t
                     if t-self.turn_since>=.07:
                         self.phase='incoming';event='PEAK_CONFIRMED'
                         pr=self.peak_record
                         issues+=self._evaluate('peak',pr['values'],pr['t'],obs['side'],pr['frame'])
+                        # A hip hinge with sustained excessive torso inclination and
+                        # little knee flexion is not a completed squat. Depth alone
+                        # remains a correctable error, not automatic rejection.
+                        validity=self.spec.get('validity',{})
+                        trunk_rule=next((r for r in self.spec['rules'] if r['code']=='SQUAT_TRUNK_LEAN'),None)
+                        if trunk_rule and pr['values']['knee_angle']>validity.get('hinge_knee_min_deg',130):
+                            lean_issue=next((i for i in self.rep_issues if i['code']=='SQUAT_TRUNK_LEAN'),None)
+                            if lean_issue:
+                                self.reject_rep=True
+                                issue=dict(lean_issue,code='SQUAT_HINGE',severity='critical',
+                                    message='상체를 조금 세우고 엉덩이를 낮춰 주세요.')
+                                issue['evidence']=dict(lean_issue['evidence'],peak_knee_angle=round(pr['values']['knee_angle'],2))
+                                issues.append(issue);self.rep_issues.append(issue)
                 else:self.turn_since=None
                 if p<.04 and t-self.start_t>.65 and self.phase=='outgoing':
                     self._abort()
@@ -226,6 +250,12 @@ class MappingEngine:
                         return self._snapshot(obs,t,p,event='REPETITION_ABORTED_TOO_FAST')
                     report=self._finish(t)
                     self.phase='complete';self.start_since=None
-                    return self._snapshot(obs,t,p,issues,'REP_COMPLETED',report)
+                    event='REP_REJECTED_FORM' if self.reject_rep else 'REP_COMPLETED'
+                    if self.reject_rep:
+                        primary=next(i for i in self.rep_issues if i['code']=='SQUAT_HINGE')
+                        if not any(i['code']=='SQUAT_HINGE' for i in issues):issues.append(primary)
+                    result=self._snapshot(obs,t,p,issues,event,report)
+                    if self.reject_rep:result['phase_label']='반복 제외 · 자세 오류'
+                    return result
             else:self.return_since=None
         return self._snapshot(obs,t,p,issues,event)

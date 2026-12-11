@@ -4,6 +4,7 @@ Start from project root: python -m prototype.live_app
 No browser/server, cloud, or synthetic verdicts are used in webcam mode.
 """
 from __future__ import annotations
+from prototype.issue_priority import issue_priority, primary_issue
 import argparse
 import json
 import os
@@ -34,12 +35,15 @@ EX_LABEL={'squat':'스쿼트 · 측면','overhead_press':'오버헤드 프레스
 FEATURE_LABEL={'knee_angle':'무릎 각도','elbow_angle':'팔꿈치 각도','trunk_lean':'몸통 기울기',
                'hip_ankle_height':'골반–발목 상대 높이','hip_angle':'고관절 각도',
                'shoulder_angle':'어깨 각도','body_line_angle':'몸통–다리 각도','hip_line_offset':'골반 기준선 차이','support_offset':'지지 위치 차이',
-               'wrist_height_gap':'양쪽 손목 높이 차이','elbow_asymmetry':'양쪽 팔꿈치 각도 차이','trunk_lateral':'좌우 몸통 기울기'}
+               'body_horizontal_angle':'수평 기울기','head_heel_angle':'머리–발뒤꿈치 기울기','upper_arm_error':'위팔 수직 편차',
+               'elbow_error':'팔꿈치 90도 편차','head_line_offset':'머리 기준선 차이',
+               'wrist_width_ratio':'손목 간격 / 어깨 너비','elbow_width_ratio':'팔꿈치 간격 / 어깨 너비','wrist_height_gap':'양쪽 손목 높이 차이','elbow_asymmetry':'양쪽 팔꿈치 각도 차이','trunk_lateral':'좌우 몸통 기울기'}
 REASON_LABEL={'MODEL_WARMUP':'동작 분류용 영상 수집 중입니다.', 'CLASSIFYING':'운동 분류가 안정될 때까지 기다립니다.',
+              'GEOMETRY_MISMATCH':'분류된 운동과 현재 관절 배치가 일치하지 않습니다.', 'MODEL_STALE':'새 분류 결과를 기다리고 있습니다.',
               'LOW_CONFIDENCE':'분류 신뢰도가 낮아 교정을 보류합니다.', 'IDLE':'Idle · 운동 피드백 대기',
               'MODEL_UNAVAILABLE':'동작 모델을 사용할 수 없습니다.', 'VIEW_STABILIZING':'촬영 방향을 확인하고 있습니다.',
               'FRONT_VIEW_REQUIRED':'프레스는 얼굴과 양팔이 보이는 정면으로 촬영해 주세요.',
-              'SQUAT_PATTERN_MISMATCH':'양발 높이 또는 양쪽 무릎 움직임이 스쿼트와 맞지 않아 평가를 보류합니다.',
+              'SQUAT_PATTERN_MISMATCH':'발목 위치 또는 무릎 움직임이 스쿼트 패턴과 맞지 않아 평가를 보류합니다.',
               'PLANK_POSITION_REQUIRED':'어깨부터 발목까지 측면 전신이 보이는 플랭크 자세를 확인합니다.',
               'PRESS_READY_REQUIRED':'팔을 어깨 높이로 접은 프레스 시작 자세에서 잠시 기다려 주세요.',
               'PRESS_POSITION_REQUIRED':'골반 위에 어깨가 놓인 프레스 자세를 확인해 주세요.',
@@ -116,6 +120,7 @@ class App:
         self.reports=[]
         self.last_state=None
         self.notice_expire=0
+        self.notice_priority=0
         self.closing=False
         self.current_video=default_video
         self.exercise_names=list_exercises()
@@ -124,6 +129,7 @@ class App:
         self.feedback_mode=tk.StringVar(value='자동 인식')
         self.camera_var=tk.StringVar(value='0')
         self.mirror_var=tk.BooleanVar(value=True)
+        self.rotate_var=tk.BooleanVar(value=False)
         self.auto_var=tk.BooleanVar(value=True)
         self.model_map=str(ROOT/'class_map.json')
         self.voice_var=tk.BooleanVar(value=True)
@@ -181,6 +187,9 @@ class App:
             bg=PANEL,fg=FG,selectcolor=PANEL_2,activebackground=PANEL,
             activeforeground=FG,font=(FONT,10))
         self.mirror_check.pack(side='right')
+        self.rotate_check=tk.Checkbutton(line,text='입력 180° 회전',variable=self.rotate_var,
+            bg=PANEL,fg=FG,selectcolor=PANEL_2,activebackground=PANEL,activeforeground=FG,font=(FONT,10))
+        self.rotate_check.pack(side='right')
         self.video_source=label(config,'입력: 웹캠 0',9,color=MUTED,bg=PANEL)
         self.video_source.pack(anchor='w',padx=14,pady=(0,7))
         toolbar=tk.Frame(parent,bg=BG)
@@ -221,9 +230,12 @@ class App:
         self.rep_number=label(line,'00',35,'bold',TEAL,PANEL)
         self.rep_number.pack(side='left',padx=(0,22))
         info=tk.Frame(line,bg=PANEL);info.pack(side='left',fill='both',expand=True)
-        label(info,'완료 반복 / 플랭크 유지 시간',9,color=MUTED,bg=PANEL).pack(anchor='w')
+        self.rep_caption=label(info,'완료 반복 / 플랭크 유지 시간',9,color=MUTED,bg=PANEL)
+        self.rep_caption.pack(anchor='w')
         self.phase_text=label(info,'대기',17,'bold',FG,PANEL)
         self.phase_text.pack(anchor='w',pady=(4,0))
+        self.total_text=label(wrapper,'스쿼트 0회 · 프레스 0회',10,color=MUTED,bg=PANEL)
+        self.total_text.pack(anchor='w',pady=(5,0))
         self.progress_canvas=tk.Canvas(wrapper,width=375,height=8,bg=PANEL,bd=0,highlightthickness=0)
         self.progress_canvas.pack(fill='x',pady=(9,7))
         self.progress_fill=self.progress_canvas.create_rectangle(0,0,0,8,fill=TEAL,outline='')
@@ -318,7 +330,7 @@ class App:
         self.dtw_text.configure(text='완료된 반복이 없습니다.')
         try:
             self.worker=LiveWorker(source,exercise=self.selected_exercise(),mirror=self.mirror_var.get(),
-                auto_map=self.model_map,voice=self.voice_var.get(),
+                auto_map=self.model_map,voice=self.voice_var.get(),rotate_180=self.rotate_var.get(),
                 feedback_mode='overhead_press' if self.feedback_mode.get()=='프레스 지정' else 'auto')
             self.worker.start()
         except Exception as exc:
@@ -331,6 +343,7 @@ class App:
         self.file_btn.configure(state='disabled')
         self.camera_btn.configure(state='disabled')
         self.mirror_check.configure(state='disabled')
+        self.rotate_check.configure(state='disabled')
         self.mode_select.configure(state='disabled')
         self.dataset_btn.configure(state='disabled')
         self.header_state.configure(text='●  카메라 연결 중',fg=GOLD)
@@ -426,33 +439,54 @@ class App:
             messagebox.showerror('실시간 분석 오류',e['message'])
         elif ty=='exercise_changed':
             self.notice_expire=0
+            self.notice_priority=0
             self.issue_text.configure(text='운동 전환: '+EX_LABEL.get(e['exercise'],e['exercise']),fg=GOLD)
             self.evidence_text.configure(text='')
             self._log('인식 운동: '+EX_LABEL.get(e['exercise'],e['exercise']))
         elif ty=='motion':
             evt=e['event'];num=e['rep']
             translations={'REP_STARTED':'반복 시작','PEAK_CONFIRMED':'최저/최고점 감지',
-                          'REP_COMPLETED':'반복 완료','REPETITION_ABORTED_INPUT_LOSS':'관절 가림으로 반복 폐기',
+                          'REP_COMPLETED':'반복 완료','REP_REJECTED_FORM':'자세 오류로 반복 집계 제외','REPETITION_ABORTED_INPUT_LOSS':'관절 가림으로 반복 폐기',
                           'REPETITION_ABORTED_TIMEOUT':'반복 시간 초과로 취소',
                           'REPETITION_ABORTED_SMALL_MOTION':'움직임이 작아 반복 취소',
                           'REPETITION_ABORTED_TOO_FAST':'반복이 너무 짧아 취소'}
             if evt in translations:self._log(f'{num}회차 · {translations[evt]}')
         elif ty=='issue':
             issue=e['issue'];ev=issue['evidence'];name=FEATURE_LABEL.get(ev['feature'],ev['feature'])
-            self._log(f"{e['rep']}회차 · {issue['code']} · {ev['measured']:.1f} / 기준 {ev['threshold']:.1f}")
+            prefix='플랭크 유지' if issue.get('exercise')=='plank' else f"{e['rep']}회차"
+            self._log(f"{prefix} · {issue['code']} · {ev['measured']:.1f} / 기준 {ev['threshold']:.1f}")
+            priority=issue_priority(issue)
+            if time.monotonic()<self.notice_expire and priority<self.notice_priority:return
+            self.notice_priority=priority
             phase=PHASES.get(issue['phase'],issue['phase'])
             side={'left':'왼쪽','right':'오른쪽'}.get(ev['side'],ev['side'])
             self.issue_text.configure(text=f"[{phase} · {side}]\n"+issue['message'],fg=RED)
-            unit='°' if ev.get('unit')=='deg' else ' (몸통 길이 비율)'
+            unit='°' if ev.get('unit')=='deg' else ' (어깨 너비 비율)' if ev.get('unit')=='shoulder_ratio' else ' (몸통 길이 비율)'
             origin={'TRAINING_REFERENCE_ASSUMED_CORRECT':'학습 통계','TRAINING_REFERENCE_PROVISIONAL_SMALL_SAMPLE':'학습 통계'}.get(ev.get('source'),'설정값')
             self.evidence_text.configure(text=f'[{origin}] {name} {ev["measured"]:.2f}{unit} · 기준 {ev["threshold"]:.2f}',fg=GOLD)
             self.notice_expire=time.monotonic()+5
+        elif ty=='voice_status':
+            self._log(e['message'])
+        elif ty=='voice_notice':
+            self._log('음성 안내 요청: '+e['message'])
         elif ty=='report':
             report=e['report'];self.reports.append(report)
             detail=('동작 추적 · 자세 교정 생략' if report.get('feedback_scope')=='motion_only' else
+                    '관찰된 구간만 교정' if report.get('feedback_scope')=='partial' else
                     '유지 시간 보고서' if report.get('kind')=='hold' else '관절 기준 평가')
-            summary=f"{report['exercise']} · {report['rep']}회 · {report['duration_sec']:.1f}초 · {detail} · 교정 알림 {len(report['issues'])}건"
-            self.dtw_text.configure(text=summary,fg=TEAL if not report['issues'] else GOLD)
+            status='자세 오류 · 집계 제외' if not report.get('counted',True) else '자세 교정 필요' if report['issues'] else '관측 조건에서 오류 미검출' if report.get('form_status')=='no_detected_issue' else '부분 평가 / 교정 없음'
+            count_label='유지' if report.get('kind')=='hold' else '집계 제외' if not report.get('counted',True) else str(report['rep'])+'회'
+            summary=f"{report['exercise']} · {count_label} · {report['duration_sec']:.1f}초 · {detail} · {status} · 교정 알림 {len(report['issues'])}건"
+            warn=bool(report['issues'])
+            if report.get('kind')=='hold':
+                current=report.get('form_status')
+                status={'correction_needed':'자세 교정 필요','partial':'일부 관절 미측정',
+                        'no_detected_issue':'관측된 자세 양호'}.get(current,'평가 보류')
+                summary=f"플랭크 {report['duration_sec']:.1f}초 시점 · {status} · 이번 유지 중 교정 알림 {report.get('session_alert_count',len(report['issues']))}건"
+                warn=current!='no_detected_issue'
+            elif report['exercise']=='overhead_press' and report['issues']:
+                summary+= ' · '+primary_issue(report['issues'])['message']
+            self.dtw_text.configure(text=summary,fg=GOLD if warn else TEAL)
             self._log('반복 보고서: '+summary)
         elif ty=='record_started':
             self._log('로컬 녹화 저장 경로: '+e['path'])
@@ -478,10 +512,11 @@ class App:
             self.file_btn.configure(state='normal')
             self.camera_btn.configure(state='normal')
             self.mirror_check.configure(state='normal')
+            self.rotate_check.configure(state='normal')
             self.dataset_btn.configure(state='normal')
             self.mode_select.configure(state='readonly')
             self.record_mode=False
-            self._log(f"종료 · 처리한 프레임 {e['frames']}개 · 완료 반복 {len(self.reports)}회")
+            self._log(f"종료 · 처리한 프레임 {e['frames']}개 · 완료 반복 {sum(r.get('counted',True) and r.get('kind')!='hold' for r in self.reports)}회")
 
     def _display_frame(self,frame,state,fps,class_name):
         self.last_state=state
@@ -497,7 +532,12 @@ class App:
         self._photo=ImageTk.PhotoImage(image)
         self.video_label.configure(image=self._photo,text='')
         self.fps_label.configure(text=f'{fps:.1f} FPS   ·   {w}×{h}')
-        self.rep_number.configure(text=(f"{state.get('hold_sec',0):.0f}s" if state['exercise']=='plank' else f"{state.get('completed_reps',0):02d}"))
+        counts=state.get('counts',{})
+        idle=state['exercise']=='idle'
+        n=sum(counts.get(k,0) for k in ('squat','overhead_press')) if idle else state.get('completed_reps',0)
+        self.rep_number.configure(text=(f"{state.get('hold_sec',0):.0f}s" if state['exercise']=='plank' else f"{n:02d}"))
+        self.rep_caption.configure(text='전체 완료 반복' if idle else '현재 운동 완료 반복 / 유지 시간')
+        self.total_text.configure(text=f"스쿼트 {counts.get('squat',0)}회 · 프레스 {counts.get('overhead_press',0)}회")
         self.phase_text.configure(text=state.get('phase_label',state['phase']))
         progress=state.get('progress') or 0
         max_width=max(100,self.progress_canvas.winfo_width())
@@ -505,23 +545,42 @@ class App:
         feature={'squat':'knee_angle','plank':'body_line_angle','overhead_press':'elbow_angle'}.get(state['exercise'],'knee_angle')
         val=state['values'].get(feature)
         self.metric_text.configure(text=f"{FEATURE_LABEL.get(feature,feature)}: {val:.1f}°" if val is not None else '관절 측정 대기')
+        if state['exercise']=='plank' and state['valid']:
+            v=state['values']
+            fields=[('기울기',max(v.get('head_heel_angle',0),v.get('body_horizontal_angle',0))),('무릎',v.get('knee_angle')),('위팔',90-v['upper_arm_error'] if 'upper_arm_error' in v else None)]
+            self.metric_text.configure(text=' / '.join(f'{label} {value:.0f}°' if value is not None else f'{label} 미측정' for label,value in fields))
         view_label={'front':'정면','side':'측면','rear_or_oblique':'후면·사선','unknown':'불확실'}.get(state.get('view'),'불확실')
         self.side_text.configure(text=f"방향 추정: {view_label} · 운동: {EX_LABEL.get(state['exercise'],state['exercise'])}")
         status='관절 추적 정상' if state['valid'] and state.get('armed') else REASON_LABEL.get(state['reason'],state['reason'] or '준비 중')
+        if state.get('feedback_scope')=='single_side' and state['valid'] and state.get('armed'):
+            status+=' · 보이는 쪽만 평가'
+        if state['exercise']=='plank' and state.get('feedback_scope')=='partial' and state['valid']:
+            status+=' · 일부 관절 미측정'
         self.tracking_text.configure(text='입력 상태: '+status,fg=TEAL if state['valid'] else GOLD)
-        if not state['valid'] or not state.get('armed'):
+        if state['exercise']=='plank':
+            self.notice_expire=0
+            self.notice_priority=0
+        if state.get('plank_form_status') and state['valid']:
+            cues=state.get('plank_current_cues',[])
+            text=primary_issue(cues)['message'] if cues else '일부 관절 미측정' if state['plank_form_status']=='partial' else '현재 플랭크 자세 양호'
+            self.issue_text.configure(text=text,fg=GOLD if cues or state['plank_form_status']=='partial' else TEAL)
+            self.evidence_text.configure(text='')
+        elif (not state['valid'] or not state.get('armed')) and not self.notice_expire:
             self.issue_text.configure(text='평가 보류: '+status,fg=GOLD)
             self.evidence_text.configure(text='분류·촬영 방향·필요한 관절이 확인되면 평가합니다.')
             self.notice_expire=0
-        elif state.get('feedback_scope')=='motion_only':
+        elif state.get('feedback_scope')=='motion_only' and not self.notice_expire:
             self.issue_text.configure(text='보이는 팔로 동작 단계와 반복을 추적 중입니다.',fg=TEAL)
             self.evidence_text.configure(text='현재 각도에서는 좌우 균형·팔꿈치 펴짐 교정을 생략합니다.')
             self.notice_expire=0
         elif not self.notice_expire:
-            self.issue_text.configure(text='현재 새로운 교정 알림이 없습니다.',fg=TEAL)
+            self.issue_text.configure(text='플랭크 자세 교정 필요' if state.get('plank_active_issues') else '현재 새로운 교정 알림이 없습니다.',fg=GOLD if state.get('plank_active_issues') else TEAL)
             self.evidence_text.configure(text='')
         self.header_state.configure(text='● 프레스 지정 모드' if self.feedback_mode.get()=='프레스 지정' else '● 자동 운동 분류 중',fg=TEAL)
-        self.model_text.configure(text=('피드백: 프레스 지정 · 모델: '+class_name) if self.feedback_mode.get()=='프레스 지정' else class_name)
+        route=state.get('routing',{})
+        source={'MODEL_GEOMETRY':'모델 + 관절 분석','MOTION_CONTINUITY':'동작 연속 추적','SESSION_CONTINUITY':'운동 세션 유지','TRACKING_GRACE':'추적 일시 보류'}.get(route.get('source'))
+        prefix='피드백: 프레스 지정 · 모델: ' if self.feedback_mode.get()=='프레스 지정' else '모델: '
+        self.model_text.configure(text=prefix+class_name+((' · '+source) if source else ''))
 
     def _close(self):
         if self.closing:return

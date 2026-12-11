@@ -132,6 +132,8 @@ def test_original_checkpoint_strict_load_inference_and_reset():
     for i in range(80):text=c.update(make_landmarks(progress=.5))
     assert isinstance(text,str)
     c.update(np.full((33,4),np.nan))
+    assert c.pre.buffer_size==60  # short loss preserves collected observations
+    for _ in range(15):c.update(np.full((33,4),np.nan))
     assert c.pre.buffer_size==0
 
 

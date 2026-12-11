@@ -71,8 +71,10 @@ for lab,features in [('squat',['trunk_lean']),('plank',['hip_sag','hip_high','su
    for rule in sq['rules']:
     if rule['feature']==key:rule.update(value=limit,threshold_source=source)
     else:rule['threshold_source']='CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA'
-  else:
-   au['plank'][key]=limit;code={'hip_sag':'PLANK_HIP_SAG','hip_high':'PLANK_HIP_HIGH','support_offset':'PLANK_SUPPORT'}[key];au.setdefault('rule_sources',{})[code]=source
+  elif key=='hip_sag':
+   # Preserve the configured plank quality limits. Historical hip-high and
+   # wrist/elbow distance statistics remain in the analysis report only.
+   au['plank'][key]=limit;au.setdefault('rule_sources',{})['PLANK_HIP_SAG']=source
 sq['threshold_source']='MIXED_TRAINING_REFERENCE_AND_CONFIGURED_RULES'
 for code in ['PRESS_PARTIAL','PRESS_ASYMMETRY','PRESS_ELBOW_ASYMMETRY','PRESS_LATERAL']:au.setdefault('rule_sources',{})[code]='CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA'
 au['source']='MIXED_TRAINING_REFERENCE_AND_CONFIGURED_RULES'

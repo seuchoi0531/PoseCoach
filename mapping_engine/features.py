@@ -31,7 +31,11 @@ def extract_features(landmarks, image_width=1280, image_height=720, threshold=0.
     def side_quality(s):
         ix = SIDES[s]
         return min(float(a[ix[j], 3]) for j in ("shoulder", "hip", "knee", "ankle"))
-    chosen = max(candidates, key=side_quality)
+    def side_in_frame(s):
+        ix=SIDES[s]
+        coords=a[[ix[j] for j in ('shoulder','hip','knee','ankle')],:2]
+        return bool(np.all((coords>=.01)&(coords<=.99)))
+    chosen = max(candidates, key=lambda s:(side_in_frame(s) and side_quality(s)>=threshold,side_quality(s)))
     ix = SIDES[chosen]
     required = ("shoulder", "hip", "knee", "ankle")
     if side_quality(chosen) < threshold:

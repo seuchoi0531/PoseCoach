@@ -32,7 +32,7 @@
       "persistence": 1,
       "joint": "knee",
       "unit": "deg",
-      "message": "최저점에서 무릎 굽힘이 설정 기준보다 작습니다. 내려간 깊이를 확인해 주세요.",
+      "message": "다음에는 무릎을 조금 더 굽혀 엉덩이를 낮춰 주세요.",
       "threshold_source": "CONFIGURED_EXPERIMENTAL_RULES_NOT_TRAINING_DATA"
     },
     {
@@ -44,7 +44,7 @@
       "persistence": 4,
       "joint": "hip",
       "unit": "deg",
-      "message": "몸통 기울기가 설정 기준을 넘었습니다. 상체 기울기를 확인해 주세요.",
+      "message": "가슴을 조금 들어 상체를 세워 주세요.",
       "threshold_source": "TRAINING_REFERENCE_ASSUMED_CORRECT"
     }
   ],
@@ -62,5 +62,9 @@
       "name": "hip_ankle_height",
       "scale": 1.0
     }
-  ]
+  ],
+  "validity": {
+    "hinge_knee_min_deg": 130,
+    "description": "Provisional configured hinge rejection: sustained trunk-limit breach plus insufficient knee bend; distinct from shallow squat alone."
+  }
 }

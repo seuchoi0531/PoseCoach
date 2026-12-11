@@ -20,7 +20,6 @@ import numpy as np
 
 from mapping_engine import MappingEngine, list_exercises
 from mapping_engine.features import SIDES
-from mapping_engine.auto_feedback import AutoFeedbackEngine
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_ROOT = Path(sys.executable).resolve().parent if getattr(sys, 'frozen', False) else ROOT
@@ -93,24 +92,41 @@ def render_pose(frame, landmarks, result, highlight=None, mirror=False):
         pts=a[:,:2]*[w,h]
         if result.get('guide_line'):
             j,k=result['guide_line'];dashed(display,pts[j],pts[k],COLOR_SKY,3)
+        if result.get('horizontal_guide'):
+            j,k=result['horizontal_guide'];dashed(display,pts[j],np.array([pts[k,0],pts[j,1]]),COLOR_TEAL,2)
         for j,k in result.get('guide_pairs',[]):
             dashed(display,pts[j],np.array([pts[j,0],pts[k,1]]),COLOR_SKY,2)
-        if result.get('exercise')=='overhead_press' and result.get('feedback_scope')!='motion_only':
+        if result.get('exercise')=='overhead_press' and result.get('feedback_scope')=='full':
             dashed(display,pts[15],np.array([pts[16,0],pts[15,1]]),COLOR_SKY,2)
         if highlight and result.get('exercise')!='squat':
-            sides=SIDES.values() if result.get('exercise')=='overhead_press' else [SIDES.get(result.get('side'),{})]
+            sides=SIDES.values() if result.get('exercise')=='overhead_press' and result.get('feedback_scope')=='full' else [SIDES.get(result.get('side'),{})]
+            if result.get('exercise')=='plank' and highlight=='knee' and result.get('plank_current_cues'):
+                cue=primary_issue(result['plank_current_cues'])
+                sides=[SIDES[cue.get('side',result['side'])]]
             for side in sides:
+                if highlight=='head' and result.get('exercise')=='plank':
+                    idx=7 if result.get('side')=='left' else 8
+                    if a[idx,3]>=.55:cv2.circle(display,tuple(pts[idx].astype(int)),13,COLOR_ORANGE,3)
                 if highlight in side:cv2.circle(display,tuple(pts[side[highlight]].astype(int)),13,COLOR_ORANGE,3)
     cv2.rectangle(display,(0,0),(w,42),(15,24,36),-1)
     status='TRACKING' if result['valid'] and result.get('armed') else 'POSITION CHECK'
     cv2.putText(display,status,(14,27),cv2.FONT_HERSHEY_SIMPLEX,.6,COLOR_TEAL if result['valid'] else COLOR_ORANGE,2,cv2.LINE_AA)
-    cv2.putText(display,f"{result.get('phase','idle').upper()} | REP {result.get('completed_reps',0)}",(max(14,w-260),27),cv2.FONT_HERSHEY_SIMPLEX,.55,(225,227,232),2,cv2.LINE_AA)
+    count=result.get("completed_reps",0)
+    caption="REP"
+    if result.get("exercise")=="plank":
+        count=f"{result.get('hold_sec',0):.0f}s";caption="HOLD"
+    if result.get("exercise")=="idle" and result.get("counts"):
+        count=sum(result["counts"].get(k,0) for k in ("squat","overhead_press"));caption="TOTAL"
+    cv2.putText(display,f"{result.get('phase','idle').upper()} | {caption} {count}",(max(14,w-260),27),cv2.FONT_HERSHEY_SIMPLEX,.55,(225,227,232),2,cv2.LINE_AA)
     cv2.putText(display,'Guides: experimental limits | View: '+result.get('view','side'),(14,h-16),cv2.FONT_HERSHEY_SIMPLEX,.45,(210,220,225),1,cv2.LINE_AA)
     return display
 
 
 from .classifier import OptionalClassifier
+from .hybrid import HybridFeedback
 from .speech import SpeechCoach, PHASES
+from .announcements import FeedbackAnnouncements
+from .issue_priority import primary_issue
 
 
 class VideoRecorder:
@@ -204,13 +220,14 @@ class LiveWorker:
     """
     def __init__(self, source=0, exercise='auto', mirror=True, complexity=1,
                  auto_map=None, checkpoint=None, capture_factory=source_capture,
-                 pose_factory=None, recorder_factory=VideoRecorder, voice=False, engine_factory=MappingEngine, realtime=True, classifier_factory=OptionalClassifier, feedback_mode='auto'):
+                 pose_factory=None, recorder_factory=VideoRecorder, voice=False, engine_factory=MappingEngine, realtime=True, classifier_factory=OptionalClassifier, feedback_mode='auto', rotate_180=False):
         self.source=source
         self.feedback_mode=feedback_mode
         self.classifier_factory=classifier_factory
         self.realtime=bool(realtime)
         self.exercise=exercise
         self.mirror=bool(mirror)
+        self.rotate_180=rotate_180
         self.complexity=int(complexity)
         self.auto_map=auto_map
         self.checkpoint=checkpoint
@@ -241,8 +258,13 @@ class LiveWorker:
         self.stop_event.set()
 
     def set_voice(self, enabled):
+        was_enabled=self.voice_enabled
         self.voice_enabled=bool(enabled)
-        if self.speech:self.speech.set_enabled(enabled)
+        if self.speech:
+            self.speech.set_enabled(enabled)
+            if enabled and not was_enabled:
+                if self.speech.say('음성 안내가 활성화되었습니다.','start'):
+                    self._emit('voice_notice',message='음성 안내가 활성화되었습니다.')
 
     def set_recording(self, enabled):
         if enabled:self.record_event.set()
@@ -261,6 +283,7 @@ class LiveWorker:
     def _run(self):
         cap=None
         pose=None
+        classifier=None
         recorder=self.recorder_factory()
         frame_index=0
         start_monotonic=time.monotonic()
@@ -268,7 +291,11 @@ class LiveWorker:
         ema_fps=0.
         try:
             self.speech=SpeechCoach(notify=lambda msg:self._emit('warning',message=msg))
+            self.speech.on_status=lambda msg:self._emit('voice_status',message=msg)
             self.speech.set_enabled(self.voice_enabled)
+            if self.voice_enabled and self.speech.say('음성 안내가 활성화되었습니다.','start'):
+                self._emit('voice_notice',message='음성 안내가 활성화되었습니다.')
+            announcements=FeedbackAnnouncements()
             if self.pose_factory is None:
                 import mediapipe as mp
                 if not hasattr(mp,'solutions'):
@@ -286,12 +313,13 @@ class LiveWorker:
             input_fps=cap.get(cv2.CAP_PROP_FPS)
             if not np.isfinite(input_fps) or input_fps<=0 or input_fps>120:input_fps=30.
             is_video=isinstance(self.source,str)
-            engine=AutoFeedbackEngine() if self.exercise=='auto' else self.engine_factory(self.exercise,adaptive_neutral=True)
+            engine=HybridFeedback() if self.exercise=='auto' else self.engine_factory(self.exercise,adaptive_neutral=True)
             self.engine=engine
             classifier=None
             if self.exercise=='auto' or self.auto_map:
                 try:
                     classifier=self.classifier_factory(self.auto_map or ROOT/'class_map.json',self.checkpoint)
+                    if not is_video and hasattr(classifier,'enable_async'):classifier.enable_async()
                     if not classifier.verified:
                         self._emit('warning',message='분류 라벨 순서는 원본 어노테이션으로 추정한 상태입니다. 실제 학습 NPZ의 label_names로 확인이 필요합니다.')
                 except Exception as exc:
@@ -312,6 +340,8 @@ class LiveWorker:
                     if is_video: self._emit('end_of_video')
                     else: self._emit('error',message='웹캠 프레임을 읽을 수 없습니다. 카메라를 다시 연결해 주세요.')
                     break
+                if self.rotate_180:
+                    frame=cv2.rotate(frame,cv2.ROTATE_180)
                 h,w=frame.shape[:2]
                 rgb=cv2.cvtColor(frame,cv2.COLOR_BGR2RGB)
                 rgb.flags.writeable=False
@@ -327,32 +357,35 @@ class LiveWorker:
                 model_state=classifier.update(landmarks,timestamp=timestamp) if classifier else '규칙 엔진 단위 테스트'
                 if self.exercise=='auto':
                     decision=classifier.decision
-                    if self.feedback_mode=='overhead_press':
-                        decision=dict(label='overhead_press',stable=True,confidence=1.,timestamp=timestamp,reason=None,source='USER_SELECTED')
-                    result=engine.update(landmarks,w,h,timestamp,decision=decision)
+                    result=engine.update(landmarks,w,h,timestamp,decision=decision,manual=self.feedback_mode=='overhead_press')
                     result['feedback_mode']=self.feedback_mode
                     result['classification']=dict(classifier.decision)
                 else:
                     result=engine.update(landmarks,w,h,timestamp)
                 if getattr(self,'_previous_exercise',None)!=result['exercise']:
-                    self._last_highlight=None;self.speech.clear()
+                    self._last_highlight=None;self.speech.clear(transient_only=True)
                     self._emit('exercise_changed',exercise=result['exercise'])
                     self._previous_exercise=result['exercise']
                 result['processing_ms']=round((time.monotonic()-capture_tick)*1000,2)
                 result_ui={k:v for k,v in result.items() if k not in ('landmarks',)}
                 if result['issues']:
-                    self._last_highlight=result['issues'][-1]['joint']
+                    self._last_highlight=primary_issue(result['issues'])['joint']
                     self._highlight_until=now+4.
                     for issue in result['issues']:
                         self._emit('issue',issue=issue,rep=result['rep'])
-                        self.speech.say(PHASES.get(issue['phase'],issue['phase'])+'에서, '+issue['message'])
+
                 if result.get('event') not in (None,'AWAITING_STANDING_RESET','EVALUATION_PAUSED'):
                     self._emit('motion',event=result['event'],rep=result['rep'])
+                for recovered in result.get('recovered_reports',[]):
+                    self._emit('report',report=recovered)
                 if result['report']:
                     self._emit('report',report=result['report'])
+                announcement=announcements.update(result,timestamp)
+                if announcement and self.voice_enabled:
+                    message,kind=announcement
+                    if self.speech.say(message,kind):self._emit('voice_notice',message=message)
                 if not result['valid']:
                     self._last_highlight=None
-                    self.speech.clear()
                 if not result['valid'] and frame_index%30==0:
                     self._emit('track_pause',reason=result['reason'])
                 try:
@@ -367,6 +400,9 @@ class LiveWorker:
                     self.record_event.clear()
                     self._emit('record_error',message='녹화 기능 오류 (분석은 계속됨): '+str(exc))
                 highlight=self._last_highlight if now<self._highlight_until else None
+                if result.get('exercise')=='plank':
+                    cues=result.get('plank_current_cues',[])
+                    highlight=primary_issue(cues)['joint'] if cues else None
                 display=render_pose(frame,landmarks,result,highlight,mirror=self.mirror)
                 self._frame(display,result_ui,ema_fps,model_state)
                 frame_index+=1
@@ -375,6 +411,7 @@ class LiveWorker:
         finally:
             self.running=False
             if self.speech:self.speech.close()
+            if classifier is not None and hasattr(classifier,'close'):classifier.close()
             try:
                 if recorder.active:self._emit('record_saved',result=recorder.end())
             except Exception as exc:
